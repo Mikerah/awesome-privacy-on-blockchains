@@ -55,6 +55,7 @@ This is a combination of papers and articles that cover various aspects of block
 
 
 ### MPC Platforms for Privacy-Preserving smart contracts
+- [Bubble by Soda Labs](https://www.sodalabs.xyz/technology)
 - [Enigma](https://enigma.co/enigma_full.pdf)
 
 ## Alternate Blockchain designs
